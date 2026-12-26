@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The output is a fraction, not kilograms. It omits tankage, residuals, engine limits, gravity/drag losses, and mission reserves; a real mass budget must include those terms.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
