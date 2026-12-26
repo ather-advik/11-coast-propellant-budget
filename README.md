@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m coast_propellant_budget "{"delta_v_m_s":1000,"exhaust_velocity_m_s":3000}"
+py -m coast_propellant_budget '{"delta_v_m_s":1000,"exhaust_velocity_m_s":3000}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
